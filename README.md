@@ -16,4 +16,4 @@ Product sub-menu: Man | Woman | Kids
 Footer section
 Works with Vite
 
-![App Screenshot](./src/assets/Screenshot.png)
+![App Screenshot](./src/assets/Screenshot.png) 
